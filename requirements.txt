@@ -1,0 +1,8 @@
+fastapi
+python-dotenv
+websockets
+httpx
+deepgram-sdk
+openai
+twilio
+pydantic    
